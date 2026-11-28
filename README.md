@@ -1,6 +1,6 @@
 # LocalLLM
 
-Status: Working Windows desktop application · In active development
+Status: Working
 
 I built LocalLLM as a desktop workspace for running local AI models, organizing projects, and working with chat, images, documents, audio, and tools in one application.
 
