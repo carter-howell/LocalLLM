@@ -1,6 +1,6 @@
 # LocalLLM
 
-Status: Working
+Status: Ongoing
 
 I built LocalLLM as a desktop workspace for running local AI models, organizing projects, and working with chat, images, documents, audio, and tools in one application.
 
